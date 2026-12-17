@@ -6,10 +6,14 @@ load_dotenv()
 
 
 class S:
-    origins = os.getenv(
+    origins = [
+    origin.strip().rstrip("/")
+    for origin in os.getenv(
         "FRONTEND_ORIGINS",
         "http://localhost:5173"
     ).split(",")
+    if origin.strip()
+]
 
     base = os.getenv(
         "DELTA_BASE_URL",
