@@ -43,7 +43,7 @@
 | Backend | Python, FastAPI |
 | AI | Groq API |
 | Exchange Integration | Delta Exchange REST API |
-| Database | SQLite |
+| Database | SQLite (Audit Logging) |
 | Deployment | Vercel, Render |
 
 ## 5. Deployment & Live Trading
@@ -68,6 +68,7 @@ Before enabling live trading, additional checks will cover API authentication, I
 ## 7. Future Scope
 
 - Direct integration with Delta Exchange API Copilot.
+- **User-configurable risk limits:** An interface allowing traders to set their own maximum order value, quantity and exposure limits instead of relying on fixed backend configurations.
 - Advanced portfolio-level risk and exposure management.
 - Support for additional exchanges and trading platforms.
 - Enhanced trade monitoring, analytics and audit reporting.
